@@ -1,5 +1,10 @@
 # Change Logs
 
+## v3.2.4
+
+ - upgrade dependencies
+
+
 ## v3.2.3
 
  - upgrade dependencies
