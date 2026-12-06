@@ -120,3 +120,4 @@ mod = ({root, ctx, data, parent, t, i18n, host}) ->
               text: hitf!render obj: ({ctx}) -> ctx.label or ctx
 
   render: -> @mod.child.view.render!
+  export: -> [{uid: "", path: [], sort-key: [], value: value-to-label(@value!)}]

@@ -1,5 +1,11 @@
 # Change Logs
 
+## v3.2.6
+
+ - `export`: label of the selected option instead of its value
+ - upgrade `@plotdb/srcbuild` and `fedep` ( npm audit: no high / critical left )
+
+
 ## v3.2.5
 
  - move `@plotdb/srcbuild` to devDependencies
